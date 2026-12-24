@@ -27,7 +27,7 @@ Süreni say, programını yap, sorularını ve denemelerini takip et, kartlarla 
 | 📑 | [[Özetler]] | Her gece gelen günlük, haftalık, aylık özet |
 | 🏅 | [[Rozetler ve Arkadaşlar]] | Motivasyon ve karşılaştırma |
 | 🛡 | [[Gizlilik ve Veri]] | Hangi bilgiler saklanır, nasıl silinir |
-| ❓ | [[Sık Sorulan Sorular|SSS (FAQ)]] | Takıldığın yerler |
+| ❓ | [Sık Sorulan Sorular](https://github.com/im-posi/PlanZen/wiki/SSS-%28FAQ%29) | Takıldığın yerler |
 | 📝 | [[Sürüm Notları]] | Neler değişti? |
 
 > [!TIP]
