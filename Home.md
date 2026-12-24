@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/KULLANICIADIN/PlanZen/main/banner.png" alt="PlanZen" width="100%">
+<img src="https://raw.githubusercontent.com/im-posi/PlanZen/main/assets/banner.png" alt="PlanZen" width="100%">
 
 # Hoş geldin 👋
 
@@ -27,7 +27,7 @@ Süreni say, programını yap, sorularını ve denemelerini takip et, kartlarla 
 | 📑 | [[Özetler]] | Her gece gelen günlük, haftalık, aylık özet |
 | 🏅 | [[Rozetler ve Arkadaşlar]] | Motivasyon ve karşılaştırma |
 | 🛡 | [[Gizlilik ve Veri]] | Hangi bilgiler saklanır, nasıl silinir |
-| ❓ | [[Sık Sorulan Sorular]] | Takıldığın yerler |
+| ❓ | [[Sık Sorulan Sorular|SSS (FAQ)]] | Takıldığın yerler |
 | 📝 | [[Sürüm Notları]] | Neler değişti? |
 
 > [!TIP]
@@ -36,11 +36,11 @@ Süreni say, programını yap, sorularını ve denemelerini takip et, kartlarla 
 ## 📱 Ekran görüntüleri
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/KULLANICIADIN/PlanZen/main/ana_ekran.jpg" width="19%" alt="Özet">
-<img src="https://raw.githubusercontent.com/KULLANICIADIN/PlanZen/main/program_ekran.jpg" width="19%" alt="Program">
-<img src="https://raw.githubusercontent.com/KULLANICIADIN/PlanZen/main/calis_ekran.jpg" width="19%" alt="Çalış">
-<img src="https://raw.githubusercontent.com/KULLANICIADIN/PlanZen/main/denemeler_ekran.jpg" width="19%" alt="Denemeler">
-<img src="https://raw.githubusercontent.com/KULLANICIADIN/PlanZen/main/istatistik_ekran.jpg" width="19%" alt="İstatistik">
+<img src="https://raw.githubusercontent.com/im-posi/PlanZen/main/assets/ekran-goruntuleri/ana_ekran.jpg" width="19%" alt="Özet">
+<img src="https://raw.githubusercontent.com/im-posi/PlanZen/main/assets/ekran-goruntuleri/program_ekran.jpg" width="19%" alt="Program">
+<img src="https://raw.githubusercontent.com/im-posi/PlanZen/main/assets/ekran-goruntuleri/calis_ekran.jpg" width="19%" alt="Çalış">
+<img src="https://raw.githubusercontent.com/im-posi/PlanZen/main/assets/ekran-goruntuleri/denemeler_ekran.jpg" width="19%" alt="Denemeler">
+<img src="https://raw.githubusercontent.com/im-posi/PlanZen/main/assets/ekran-goruntuleri/istatistik_ekran.jpg" width="19%" alt="İstatistik">
 </div>
 
 <sub>Görüntülerdeki öğrenci ve veriler örnektir.</sub>
